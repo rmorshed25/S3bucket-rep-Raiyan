@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oak & Home | Modern Furniture</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#faf8f5;
+    color:#333;
+}
+
+header{
+    width:100%;
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:100;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:white;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d6c4a6;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80");
+    background-attachment:fixed;
+
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    width:90%;
+    margin:auto;
+    color:white;
+    max-width:650px;
+}
+
+.hero h1{
+    font-size:65px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:35px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 38px;
+    background:#c9a66b;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#b38e4d;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.title h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#666;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    margin-bottom:12px;
+}
+
+.price{
+    color:#b5873e;
+    font-size:22px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    align-items:center;
+    gap:60px;
+}
+
+.about img{
+    width:100%;
+    border-radius:12px;
+}
+
+.about h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.about p{
+    line-height:1.9;
+    color:#666;
+}
+
+.cta{
+    position: relative;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+url("https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+        /*url("https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=1600&q=80");*/
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Parallax Effect */
+    background-attachment: fixed;
+
+    color: white;
+    text-align: center;
+
+    padding: 140px 20px;
+
+    overflow: hidden;
+}
+
+.cta h2{
+    font-size:48px;
+    margin-bottom:20px;
+    position:relative;
+    z-index:2;
+}
+
+.cta p{
+    max-width:700px;
+    margin:0 auto 35px;
+    line-height:1.8;
+    position:relative;
+    z-index:2;
+}
+
+.cta .btn{
+    position:relative;
+    z-index:2;
+}
+footer{
+    background:#181818;
+    color:#aaa;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:20px;
+}
+
+nav ul li{
+    margin:0 10px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">OAK & HOME</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Collections</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Furniture Designed for Modern Living</h1>
+
+<p>
+Transform your space with handcrafted furniture that blends comfort,
+simplicity, and timeless elegance.
+</p>
+
+<a href="#" class="btn">Explore Collection</a>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="title">
+<h2>Featured Collection</h2>
+<p>Minimalist furniture crafted with premium materials.</p>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Modern Grey Sofa</h3>
+<p>Soft fabric upholstery with solid oak legs, designed for everyday comfort.</p>
+<div class="price">$899</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Scandinavian Chair</h3>
+<p>Natural wood finish with premium cushions for an elegant dining experience.</p>
+<div class="price">$249</div>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=800&q=80">
+<div class="card-content">
+<h3>Oak Dining Table</h3>
+<p>Beautiful handcrafted dining table built to last generations.</p>
+<div class="price">$1,250</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+<div>
+
+<h2>Inspired by Nature</h2>
+
+<p>
+
+Every piece in our collection is thoughtfully crafted using sustainable
+materials and timeless Scandinavian design principles.
+Whether you're furnishing a cozy apartment or a spacious home,
+our furniture brings warmth, simplicity, and functionality into every room.
+
+</p>
+
+<br>
+
+<a href="#" class="btn">Learn More</a>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Create Your Dream Home</h2>
+
+<p>
+
+Discover beautiful furniture designed for modern lifestyles.
+Quality craftsmanship, elegant design, and comfort come together
+to make every space feel like home.
+
+</p>
+
+<a href="#" class="btn">Shop Now</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Oak & Home Furniture. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
